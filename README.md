@@ -6,6 +6,8 @@
 
 </div>
 
+A VERIQTA resource. **[Official VERIQTA website](https://veriqta.com/)** — engineering education, technical publishing and professional assessment.
+
 <a id="contents"></a>
 
    [Tools](#tool-directory) · [Learning](#learning) · [YouTube](#videos) · [Certifications](#certifications) · [Interviews](#interviews) · [Resumes](#careers) · [Projects](#projects) · [Books & communities](#community)
